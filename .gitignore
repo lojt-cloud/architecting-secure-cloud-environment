@@ -1,0 +1,26 @@
+# Secrets & credentials — never commit
+*.pem
+*.key
+.env
+.env.*
+credentials
+credentials.json
+aws-credentials*
+ 
+# AWS CLI local config, if ever created inside the repo
+.aws/
+ 
+# Temp files generated while running lab commands
+versions.json
+markers.json
+*.tmp
+verify.csv
+ 
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+ 
+# Logs
+*.log
